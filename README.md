@@ -3,8 +3,6 @@
   <img src="https://www.gitskins.com/api/section/pet-device?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="Manish's code pet" />
 </picture></a>
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=manish2900&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-about?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="About Manish: BE CSE @ Chandigarh University · Learning Python | C | C++ | JavaScript · Building projects &amp;amp; sharpening DSA · Aspiring Software Engineer" />
@@ -24,5 +22,3 @@
 </picture>
 
 <a href="https://github.com/manish2900">GitHub</a>
-
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=manish2900">GitSkins</a></sub>
