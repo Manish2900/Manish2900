@@ -1,16 +1,28 @@
-# 💫 About Me:
-I'm a student currently pursuing CSE.<br>Currently I'm learning React JS. <br>I'm looking for help with frontend as I'm just getting started.
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=manish2900"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=manish2900&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="Manish's code pet" />
+</picture></a>
 
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/SuhGWzB9) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_manish.290) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Manish Kumar) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=manish2900&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="About Manish: BE CSE @ Chandigarh University · Learning Python | C | C++ | JavaScript · Building projects &amp;amp; sharpening DSA · Aspiring Software Engineer" />
+</picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Manish2900&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Manish2900&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manish2900&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/Manish2900/VoluGuard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=0&r=VoluGuard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=0&r=VoluGuard&mode=dark&v=2026-11-11" width="49%" alt="VoluGuard: " /></picture></a> <a href="https://github.com/Manish2900/24BCS10660_MANISH"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=1&r=24BCS10660_MANISH&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=1&r=24BCS10660_MANISH&mode=dark&v=2026-11-11" width="49%" alt="24BCS10660_MANISH: " /></picture></a>
+<a href="https://github.com/Manish2900/SD_24BCS10660_MANISH"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=2&r=SD_24BCS10660_MANISH&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=2&r=SD_24BCS10660_MANISH&mode=dark&v=2026-11-11" width="49%" alt="SD_24BCS10660_MANISH: " /></picture></a> <a href="https://github.com/Manish2900/24BCS10660_Manish_ADBMS"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=3&r=24BCS10660_Manish_ADBMS&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manish2900&i=3&r=24BCS10660_Manish_ADBMS&mode=dark&v=2026-11-11" width="49%" alt="24BCS10660_Manish_ADBMS: " /></picture></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=manish2900&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, Java, Python, HTML, CSS, C++" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=manish2900&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=manish2900&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/manish2900">GitHub</a>
+
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=manish2900">GitSkins</a></sub>
